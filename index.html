@@ -44,5 +44,9 @@
   </ol>
 
   <div class="note">한 번 신뢰를 설정하면 다음 업데이트부터는 이 과정이 필요 없습니다.</div>
+<script>
+if (/KAKAOTALK/i.test(navigator.userAgent))
+  location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href);
+</script>
 </body>
 </html>
